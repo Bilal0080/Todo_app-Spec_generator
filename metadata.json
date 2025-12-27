@@ -1,0 +1,5 @@
+{
+  "name": "SpecFlow: Dev-Centric Todo & Spec Generator",
+  "description": "A developer-focused task manager that leverages Gemini to transform requirements into specification-driven Python code and discovers Open Educational Resources (OER) for implementation support.",
+  "requestFramePermissions": []
+}
